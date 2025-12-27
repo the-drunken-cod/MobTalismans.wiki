@@ -1,5 +1,3 @@
-## Mob Talismans Wiki
-
 - Talismans
   - [Conduit Necklace](https://github.com/the-drunken-cod/MobTalismans/wiki/Talismans#conduit-necklace): hurts aggressive aquatic mobs in the vicinity
   - [Creeper Belt](https://github.com/the-drunken-cod/MobTalismans/wiki/Talismans#creeper-belt): prevents nearby creepers from doing block damage
