@@ -1,3 +1,10 @@
+# Talismans
+Talismans are wearable equipment that will affect the world or mobs around you when worn.  
+Click the "Open Accessories Screen" button in the top right of your character preview in your inventory GUI to wear the talismans.  
+When triggered, the talismans will take damage. You may enchant them with [Unbreaking](https://minecraft.wiki/w/Unbreaking) or [Mending](https://minecraft.wiki/w/Mending) to prolong how much they last.
+
+<br>
+
 ## Conduit Necklace
 Hurts aggressive aquatic mobs in the vicinity.  
 By default this applies to [Drowned](https://minecraft.wiki/w/Drowned) and [Guardians](https://minecraft.wiki/w/Guardian), which will slowly take damage, as if the player was actually wearing a [Conduit.](https://minecraft.wiki/w/Conduit)  
@@ -10,7 +17,7 @@ Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drun
 
 ## Creeper Belt
 Prevents nearby [Creepers](https://minecraft.wiki/w/Creeper) and [Charged Creepers](https://minecraft.wiki/w/Creeper#Charged_creeper) from doing block damage.  
-When wearing this belt, any nearby Creeper will emit a puff of smoke, indicating its block-damaging properties have been removed. This will also take 1 durability off the talisman. Upon explosion, the Creeper will only deal HP damage, not block damage.  
+When wearing this belt, any nearby Creeper will emit a puff of smoke, indicating its block-damaging properties have been removed, and taking 1 durability off the talisman. Upon explosion, the Creeper will only deal HP damage, not block damage.  
 This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_explosion_block_damage` (until the Creeper despawns).  
   
 ![Creeper Belt Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/creeper_talisman.png)  
@@ -20,7 +27,8 @@ Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drun
 
 ## Enderman Anklet
 Prohibits nearby [Endermen](https://minecraft.wiki/w/Enderman) from picking up blocks.  
-When wearing this belt, any nearby Enderman will emit a puff of smoke, taking 1 durability off the talisman and indicating they will no longer be able to pick up or place blocks.  
+When wearing this belt, any nearby Enderman will emit a puff of smoke, indicating they will no longer be able to pick up or place blocks.  
+This will take 1 durability off the talisman per converted enderman.  
 This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_enderman_griefing` (until the Enderman despawns).  
   
 ![Enderman Anklet Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/enderman_talisman.png)  
@@ -30,7 +38,7 @@ Endermite Scales are dropped by killing Endermites (higher chance with Looting).
 <br>
 
 ## Silverfish Bangle
-Converts nearby [infested blocks](https://minecraft.wiki/w/Infested_Block) to their non-infested variant, taking 1 durability and emitting a silverfish sound upon doing so.  
+Converts nearby [infested blocks](https://minecraft.wiki/w/Infested_Block) to their non-infested variant, emitting a silverfish sound upon doing so and taking 1 durability off the talisman.  
   
 ![Silverfish Bangle Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/silverfish_talisman.png)  
 Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)  
