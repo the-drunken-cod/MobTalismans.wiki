@@ -6,7 +6,7 @@ When triggered, the talismans will take damage. You may enchant them with [Unbre
 <br>
 
 ## Conduit Necklace
-Hurts aggressive aquatic mobs in the vicinity.  
+Hurts [hostile aquatic mobs](https://github.com/the-drunken-cod/MobTalismans/wiki/Technical#hostile-aquatic) in the vicinity.  
 By default this applies to [Drowned](https://minecraft.wiki/w/Drowned) and [Guardians](https://minecraft.wiki/w/Guardian), which will slowly take damage, as if the player was actually wearing a [Conduit.](https://minecraft.wiki/w/Conduit)  
 Each damage tick will take 1 durability off the talisman.  
   
