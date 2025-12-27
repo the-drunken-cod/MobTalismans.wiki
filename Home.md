@@ -12,3 +12,4 @@
 - Materials
   - [Endermite Scale](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#endermite-scale)
   - [Silverfish Scale](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#silverfish-scale)
+- [Technical](https://github.com/the-drunken-cod/MobTalismans/wiki/Technical) (datapack & modding stuff)
