@@ -2,6 +2,34 @@ This page is directed at all the sweaty datapacker and modder nerds ;)
 
 <br>
 
+## Block Tags
+### Infested Blocks
+`mobtalismans:infested`  
+This block tag should include all blocks that can be infested by Silverfish.  
+If you made a mod that adds additional blocks to be infested and wanna make sure it's compatible, just make sure they are added to `BLOCK_BY_HOST_BLOCK` in `net.minecraft.world.level.block.InfestedBlock` via Mixin.
+
+<br>
+
+## Item Tags
+### Talismans
+`mobtalismans:talismans`  
+Includes every talisman.
+
+<br>
+
+### Talisman Vessels
+`mobtalismans:talisman_vessels`  
+Includes every talisman vessel.
+
+<br>
+
+## Entity Type Tags
+### Hostile Aquatic
+`mobtalismans:hostile_aquatic`  
+Any mob on this list will be hurt by a [Conduit Necklace.](https://github.com/the-drunken-cod/MobTalismans/wiki/Talismans#conduit-necklace)
+
+<br>
+
 ## Advancement Criteria
 ### Talisman Triggered
 `mobtalismans:talisman_triggered`  
