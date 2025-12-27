@@ -28,7 +28,8 @@ When wearing this belt, any nearby Enderman will emit a puff of smoke, taking 1 
 This property is persisted until the Enderman despawns.  
   
 ![Enderman Anklet Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/enderman_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel]()
+Tier 2 recipe - requires a [Refined Talisman Vessel]()  
+Endermite Scales are dropped by killing Endermites (higher chance with Looting).
 
 <br>
 
@@ -36,7 +37,8 @@ Tier 2 recipe - requires a [Refined Talisman Vessel]()
 Converts infested blocks nearby to their non-infested variant, taking 1 damage and emitting a silverfish sound upon doing so.  
   
 ![Silverfish Bangle Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/silverfish_talisman.png)  
-Tier 1 recipe - requires a [Crude Talisman Vessel]()
+Tier 1 recipe - requires a [Crude Talisman Vessel]()  
+Silverfish Scales are dropped by killing Silverfish (higher chance with Looting).
 
 <br>
 
