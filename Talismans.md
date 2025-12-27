@@ -1,50 +1,46 @@
-# Mob Talismans Wiki - Talismans
-
-<br>
-
 ## Conduit Necklace
 Hurts aggressive aquatic mobs in the vicinity.  
-By default this applies to Drowned and Guardians, which will slowly take damage, as if the player was wearing an actual conduit.  
-Each damage tick will take 1 damage off the talisman.  
+By default this applies to [Drowned](https://minecraft.wiki/w/Drowned) and [Guardians](https://minecraft.wiki/w/Guardian), which will slowly take damage, as if the player was actually wearing a [Conduit.](https://minecraft.wiki/w/Conduit)  
+Each damage tick will take 1 durability off the talisman.  
   
 ![Conduit Necklace Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/conduit_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel]()
+Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)
 
 <br>
 
 ## Creeper Belt
-Prevents nearby Creepers from doing block damage.  
-When wearing this belt, any nearby creeper will emit a puff of smoke, taking 1 damage off the talisman and indicating its block-damaging properties have been removed. Upon explosion, it will only deal damage.  
-This property is persisted until the Creeper despawns.
+Prevents nearby [Creepers](https://minecraft.wiki/w/Creeper) and [Charged Creepers](https://minecraft.wiki/w/Creeper#Charged_creeper) from doing block damage.  
+When wearing this belt, any nearby Creeper will emit a puff of smoke, indicating its block-damaging properties have been removed. This will also take 1 durability off the talisman. Upon explosion, the Creeper will only deal HP damage, not block damage.  
+This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_explosion_block_damage` (until the Creeper despawns).  
   
 ![Creeper Belt Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/creeper_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel]()
+Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)
 
 <br>
 
 ## Enderman Anklet
-Prohibits nearby Endermen from picking up blocks.  
-When wearing this belt, any nearby Enderman will emit a puff of smoke, taking 1 damage off the talisman and indicating they will no longer be able to pick up or place blocks.  
-This property is persisted until the Enderman despawns.  
+Prohibits nearby [Endermen](https://minecraft.wiki/w/Enderman) from picking up blocks.  
+When wearing this belt, any nearby Enderman will emit a puff of smoke, taking 1 durability off the talisman and indicating they will no longer be able to pick up or place blocks.  
+This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_enderman_griefing` (until the Enderman despawns).  
   
 ![Enderman Anklet Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/enderman_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel]()  
+Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)  
 Endermite Scales are dropped by killing Endermites (higher chance with Looting).
 
 <br>
 
 ## Silverfish Bangle
-Converts infested blocks nearby to their non-infested variant, taking 1 damage and emitting a silverfish sound upon doing so.  
+Converts nearby [infested blocks](https://minecraft.wiki/w/Infested_Block) to their non-infested variant, taking 1 durability and emitting a silverfish sound upon doing so.  
   
 ![Silverfish Bangle Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/silverfish_talisman.png)  
-Tier 1 recipe - requires a [Crude Talisman Vessel]()  
+Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)  
 Silverfish Scales are dropped by killing Silverfish (higher chance with Looting).
 
 <br>
 
 ## Phantom Cloak
-Deters phantoms, just like cats do.  
+Deters [phantoms](https://minecraft.wiki/w/Phantom), in the same way cats do.  
 Each swoop of a phantom targeting the current player will take 1 durability and cancel the swoop.  
   
 ![Phantom Cloak Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/phantom_talisman.png)  
-Tier 1 recipe - requires a [Crude Talisman Vessel]()
+Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)
