@@ -5,21 +5,21 @@ This page is directed at all the sweaty datapacker and modder nerds ;)
 ## Block Tags
 ### Infested Blocks
 `mobtalismans:infested`  
-This block tag should include all blocks that can be infested by Silverfish.  
-If you made a mod that adds additional blocks to be infested and wanna make sure it's compatible, just make sure they are added to `BLOCK_BY_HOST_BLOCK` in `net.minecraft.world.level.block.InfestedBlock` via Mixin.
+This block tag includes all blocks that can be infested by Silverfish.  
+If you made a mod that adds additional blocks to be infested and wanna make sure it's compatible, just ensure they are added to `BLOCK_BY_HOST_BLOCK` in `net.minecraft.world.level.block.InfestedBlock`.
 
 <br>
 
 ## Item Tags
 ### Talismans
 `mobtalismans:talismans`  
-Includes every talisman.
+Contains every talisman.
 
 <br>
 
 ### Talisman Vessels
 `mobtalismans:talisman_vessels`  
-Includes every talisman vessel.
+Contains every talisman vessel.
 
 <br>
 
@@ -79,7 +79,7 @@ This advancement criterion will trigger every time a talisman applies its effect
 ### Config Enabled
 `mobtalismans:config_enabled`  
 This condition can be passed the prop `config_key` set to one of the talismans (without the namespace), to check whether it was enabled in the config or not.  
-This could be used in a `neoforge:conditions` block or elsewhere when modifying recipes.  
+This could be used in a `neoforge:conditions` block or elsewhere in datapacks.  
   
 <details><summary>Example - click to expand</summary>
 
