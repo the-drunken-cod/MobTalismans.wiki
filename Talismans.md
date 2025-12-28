@@ -48,7 +48,7 @@ Silverfish Scales are dropped by killing Silverfish (higher chance with Looting)
 
 ## Phantom Cloak
 Deters [phantoms](https://minecraft.wiki/w/Phantom), in the same way cats do.  
-Each swoop of a phantom targeting the current player will take 1 durability and cancel the swoop.  
+Each swoop of a phantom targeting the player will take 1 durability and cancel the swoop.  
   
 ![Phantom Cloak Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/phantom_talisman.png)  
 Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)
