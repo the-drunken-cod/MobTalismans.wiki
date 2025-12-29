@@ -33,7 +33,7 @@ This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_
   
 ![Enderman Anklet Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/enderman_talisman.png)  
 Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)  
-Endermite Scales are dropped by Endermites (higher chance with Looting).
+Endermite Scales have a chance to drop when killing [Endermites.](https://minecraft.wiki/w/Endermite) The chance increases with each level of [Looting.](https://minecraft.wiki/w/Looting)  
 
 <br>
 
@@ -42,7 +42,7 @@ Converts nearby [infested blocks](https://minecraft.wiki/w/Infested_Block) to th
   
 ![Silverfish Bangle Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/silverfish_talisman.png)  
 Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)  
-Silverfish Scales are dropped by Silverfish (higher chance with Looting).
+Silverfish Scales have a chance to drop when killing [Silverfish.](https://minecraft.wiki/w/Silverfish) The chance increases with each level of [Looting.](https://minecraft.wiki/w/Looting)  
 
 <br>
 
