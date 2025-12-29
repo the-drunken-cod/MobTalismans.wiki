@@ -1,7 +1,7 @@
 # Talismans
-Talismans are wearable equipment that will affect the world or mobs around you when worn.  
-Click the "Open Accessories Screen" button in the top right of your character preview in your inventory GUI to wear the talismans.  
-When triggered, the talismans will take damage. You may enchant them with [Unbreaking](https://minecraft.wiki/w/Unbreaking) or [Mending](https://minecraft.wiki/w/Mending) to prolong how much they last.
+Talismans are wearable equipment that will affect mobs or the world around you while worn.  
+When triggered, they will take damage by default (can be turned off individually in the config). You may enchant talismans with [Unbreaking](https://minecraft.wiki/w/Unbreaking) or [Mending](https://minecraft.wiki/w/Mending) to prolong how much they last.  
+After making a talisman, click the "Open Accessories Screen" button in the top right corner of the character preview in your inventory GUI to wear it.  
 
 <br>
 
