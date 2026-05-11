@@ -5,9 +5,9 @@
   - [Silverfish Bangle](https://github.com/the-drunken-cod/MobTalismans/wiki/Talismans#silverfish-bangle): converts infested blocks nearby to their non-infested variant
   - [Phantom Cloak](https://github.com/the-drunken-cod/MobTalismans/wiki/Talismans#phantom-cloak): deters phantoms, just like cats do
 - [**Talisman Vessels**](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels)
-  - [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)
-  - [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)
+  - [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel): Tier 1 Talisman Crafting Material
+  - [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel): Tier 2 Talisman Crafting Material
 - [**Materials**](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials)
-  - [Endermite Scale](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#endermite-scale)
-  - [Silverfish Scale](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#silverfish-scale)
+  - [Endermite Scale](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#endermite-scale): Drops from Endermites; Talisman Crafting Material
+  - [Silverfish Scale](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#silverfish-scale): Drops from Silverfishes; Talisman Crafting Material
 - [**Technical**](https://github.com/the-drunken-cod/MobTalismans/wiki/Technical) (datapack & modding stuff)
