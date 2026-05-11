@@ -6,12 +6,12 @@ After making a talisman, click the "Open Accessories Screen" button in the top r
 <br>
 
 ## Conduit Necklace
-Hurts [hostile aquatic mobs](https://github.com/the-drunken-cod/MobTalismans/wiki/Technical#hostile-aquatic) in the vicinity.  
+Hurts [hostile aquatic mobs](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Technical#hostile-aquatic) in the vicinity.  
 By default this applies to [Drowned](https://minecraft.wiki/w/Drowned) and [Guardians](https://minecraft.wiki/w/Guardian), which will slowly take damage, as if the player was actually wearing a [Conduit.](https://minecraft.wiki/w/Conduit)  
 Each damage tick will take 1 durability off the talisman.  
   
-![Conduit Necklace Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/conduit_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)
+![Conduit Necklace Recipe](https://raw.githubusercontent.com/the-drunken-cod/Mob-Mementos/refs/heads/main/.github/assets/recipes/conduit_necklace.png)  
+Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Talisman-Vessels#refined-talisman-vessel)
 
 <br>
 
@@ -20,8 +20,8 @@ Prevents nearby [Creepers](https://minecraft.wiki/w/Creeper) and [Charged Creepe
 When wearing this belt, any nearby Creeper will emit a puff of smoke, indicating its block-damaging properties have been removed, and taking 1 durability off the talisman. Upon explosion, the Creeper will only deal HP damage, not block damage.  
 This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_explosion_block_damage` (until the Creeper despawns).  
   
-![Creeper Belt Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/creeper_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)
+![Creeper Belt Recipe](https://raw.githubusercontent.com/the-drunken-cod/Mob-Mementos/refs/heads/main/.github/assets/recipes/creeper_belt.png)  
+Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Talisman-Vessels#refined-talisman-vessel)
 
 <br>
 
@@ -31,18 +31,18 @@ When wearing this belt, any nearby Enderman will emit a puff of smoke, indicatin
 This will take 1 durability off the talisman per converted enderman.  
 This property is persisted using the NBT key `NeoForgeData.mobtalismans:prevent_enderman_griefing` (until the Enderman despawns).  
   
-![Enderman Anklet Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/enderman_talisman.png)  
-Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#refined-talisman-vessel)  
-[Endermite Scales](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#endermite-scale) have a chance to drop when killing [Endermites.](https://minecraft.wiki/w/Endermite) The chance increases with each level of [Looting.](https://minecraft.wiki/w/Looting)  
+![Enderman Anklet Recipe](https://raw.githubusercontent.com/the-drunken-cod/Mob-Mementos/refs/heads/main/.github/assets/recipes/enderman_anklet.png)  
+Tier 2 recipe - requires a [Refined Talisman Vessel](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Talisman-Vessels#refined-talisman-vessel)  
+[Endermite Scales](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Materials#endermite-scale) have a chance to drop when killing [Endermites.](https://minecraft.wiki/w/Endermite) The chance increases with each level of [Looting.](https://minecraft.wiki/w/Looting)  
 
 <br>
 
 ## Silverfish Bangle
 Converts nearby [infested blocks](https://minecraft.wiki/w/Infested_Block) to their non-infested variant, emitting a silverfish sound upon doing so and taking 1 durability off the talisman.  
   
-![Silverfish Bangle Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/silverfish_talisman.png)  
-Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)  
-[Silverfish Scales](https://github.com/the-drunken-cod/MobTalismans/wiki/Materials#silverfish-scale) have a chance to drop when killing [Silverfish.](https://minecraft.wiki/w/Silverfish) The chance increases with each level of [Looting.](https://minecraft.wiki/w/Looting)  
+![Silverfish Bangle Recipe](https://raw.githubusercontent.com/the-drunken-cod/Mob-Mementos/refs/heads/main/.github/assets/recipes/silverfish_bangle.png)  
+Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Talisman-Vessels#crude-talisman-vessel)  
+[Silverfish Scales](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Materials#silverfish-scale) have a chance to drop when killing [Silverfish.](https://minecraft.wiki/w/Silverfish) The chance increases with each level of [Looting.](https://minecraft.wiki/w/Looting)  
 
 <br>
 
@@ -50,5 +50,5 @@ Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunke
 Deters [phantoms](https://minecraft.wiki/w/Phantom), in the [same way a cat would.](https://minecraft.wiki/w/Cat#Behavior)  
 Each swoop of a phantom targeting the player will take 1 durability and cancel the swoop.  
   
-![Phantom Cloak Recipe](https://raw.githubusercontent.com/the-drunken-cod/MobTalismans/refs/heads/main/.github/assets/recipes/phantom_talisman.png)  
-Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/MobTalismans/wiki/Talisman-Vessels#crude-talisman-vessel)
+![Phantom Cloak Recipe](https://raw.githubusercontent.com/the-drunken-cod/Mob-Mementos/refs/heads/main/.github/assets/recipes/phantom_cloak.png)  
+Tier 1 recipe - requires a [Crude Talisman Vessel](https://github.com/the-drunken-cod/Mob-Mementos/wiki/Talisman-Vessels#crude-talisman-vessel)
